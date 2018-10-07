@@ -1,5 +1,4 @@
-**To start write code with _me_, install the<br>
-library package in the releases pages**
+**Pour commencer de coder avec _moi_, installez déjà la librairie dans la section code > releases**
 
 Puis, importez la classe principale
 ```Python
