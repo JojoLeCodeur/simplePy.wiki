@@ -12,4 +12,13 @@ Vous pouvez aussi écrire légerement plus court :
 import simplePy.simplePy as simplePy # renommage du module
 simple_py = simplePy.simplePy() # module renommé (simplePy) + nom de la classe (simplePy)
 ```
-Je vous déconseille l'utilisation de `from ... import ...`
+Je vous déconseille l'utilisation de `from ... import ...`<br>
+<br>
+Pour l'utilisation des autres classes de la librairie,
+```Python
+#coding: utf-8
+import <souslibrairie> as renommee
+simObj = renommee.<classe>(simple_py)
+# Il faudra toujours utiliser un objet de la classe simplePy (simplePy.simplePy) en 1er paramètre
+# pour que l'objet "simObj" soit correctement instancié
+```
