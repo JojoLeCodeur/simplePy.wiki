@@ -1,4 +1,4 @@
-**Pour commencer de coder avec _moi_, installez déjà la librairie dans la section code > releases**
+**Pour commencer de coder avec _simplePy_, installez déjà la librairie dans la section [releases](https://github.com/JojoLeCodeur/simplePy/releases)**
 
 Puis, importez la classe principale
 ```Python
@@ -19,6 +19,6 @@ Pour l'utilisation des autres classes de la librairie,
 #coding: utf-8
 import <souslibrairie> as renommee
 simObj = renommee.<classe>(simple_py)
-# Il faudra toujours utiliser un objet de la classe simplePy (simplePy.simplePy) en 1er paramètre
-# pour que l'objet "simObj" soit correctement instancié
+# Il faudra toujours utiliser un objet de la classe simplePy (simplePy.simplePy)
+# en 1er paramètre pour que l'objet "simObj" soit correctement instancié
 ```
