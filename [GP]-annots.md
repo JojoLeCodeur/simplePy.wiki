@@ -12,6 +12,6 @@ En appelant la fonction (ici, _fonction_):
 ```Python
 #coding: utf-8
 print(fonction())
-# Output : None
+# Output : None (@retourne_None ayant modifié fonction() et lui a fait retourner None)
 ```
 Dans _simplePy_, il existe des annotations, en important `annots.<nom_annotation>`
