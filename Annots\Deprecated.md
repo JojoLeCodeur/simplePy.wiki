@@ -1,5 +1,6 @@
 # Annotations
 ## Deprecated
+Importer avec : `import annots.deprecated`<br>
 L'annotation deprecated s'utilise comme ceci:
 ```Python
 #coding: utf-8
